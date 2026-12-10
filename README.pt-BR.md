@@ -56,7 +56,7 @@ hospeda nem distribui nenhum livro.
 
 ### Sempre em dia
 - **Capítulos novos:** nos livros que você escolher, o app procura capítulos novos e manda notificação.
-- **Atualizações do app:** ao abrir, o app procura uma versão nova, baixa e pergunta se quer instalar.
+- **Atualizações do app** chegam pela Google Play.
 - **Backup:** exporte e importe a biblioteca em arquivo, ou conecte a conta Google para um backup automático no
   **seu próprio Google Drive** (a cada 6 h, 12 h, todo dia ou toda semana): sites, dados dos EPUBs, onde parou,
   anotações, notas, glossários e configurações.
@@ -85,10 +85,13 @@ para nunca copiar, hospedar ou distribuir obras protegidas por direitos autorais
 
 ## Instalar
 
-Baixe o `Novel-Shelf-X.Y.apk` mais recente na página **Releases** e abra no celular Android (Android 7.0 ou
-mais novo). As versões seguintes são oferecidas pelo próprio app.
+O Novel Shelf vai chegar à **Google Play**. As atualizações virão pela loja.
 
 ## Sugestões e problemas
 
 Este repositório guarda as versões públicas, a documentação e o espaço para ideias e problemas. Use as
 **Issues** para sugerir uma função ou reportar um problema (o app tem botões para isso nas Configurações).
+
+## Privacidade
+
+Veja a [política de privacidade](PRIVACY.md).

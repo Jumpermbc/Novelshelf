@@ -57,7 +57,7 @@ It does not host or distribute any book.
 
 ### Staying up to date
 - **New chapters:** for the books you choose, the app checks for new chapters and sends a notification.
-- **App updates:** when the app opens, it checks for a new version, downloads it and asks to install it.
+- **App updates** arrive through Google Play.
 - **Backup:** export and import your library as a file, or connect your Google account for an automatic
   backup in **your own Google Drive** (every 6 h, 12 h, day or week): sites, imported EPUB info, where you
   stopped, notes, ratings, glossaries and settings.
@@ -86,10 +86,13 @@ that it never copies, hosts or distributes copyrighted works:
 
 ## Installing
 
-Download the latest `Novel-Shelf-X.Y.apk` from the **Releases** page and open it on your Android phone
-(Android 7.0 or newer). Later versions are offered by the app itself.
+Novel Shelf is coming to **Google Play**. Updates will be delivered by the store.
 
 ## Feedback
 
 This repository holds the public releases, the documentation and the place for ideas and bug reports.
 Use **Issues** to suggest a feature or report a problem (the app has buttons for both in Settings).
+
+## Privacy
+
+See the [privacy policy](PRIVACY.md).
