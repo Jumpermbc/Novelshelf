@@ -50,6 +50,8 @@ hospeda nem distribui nenhum livro.
   sua chave de API (todos têm cota grátis por mês). As traduções ficam guardadas no celular, para não gastar a
   cota de novo ao reabrir um capítulo.
 - **Glossário:** nomes de personagens, lugares e habilidades ficam sem traduzir, ou do jeito que você escrever.
+  O app **detecta os nomes sozinho** (grátis, no celular), e o glossário feito num volume vale para a
+  **coleção inteira**. Livros EPUB são traduzidos no celular por padrão.
 - **EPUB:** importe os seus arquivos EPUB e leia com as mesmas ferramentas.
 
 ### Sempre em dia

@@ -51,6 +51,8 @@ It does not host or distribute any book.
   LibreTranslate** with your own API key (all have a free monthly quota). Translations are kept on the phone so
   the quota is not spent again when you reopen a chapter.
 - **Glossary:** character, place and skill names are kept untranslated, or replaced by the spelling you choose.
+  The app can **detect the names automatically** (free, on the phone), and a glossary made in one volume applies
+  to the **whole collection**. EPUB books are translated on the phone by default.
 - **EPUB:** import your own EPUB files and read them with the same tools.
 
 ### Staying up to date
