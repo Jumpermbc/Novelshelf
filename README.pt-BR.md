@@ -89,7 +89,7 @@ O Novel Shelf vai chegar à **Google Play**. As atualizações virão pela loja.
 
 ## Sugestões e problemas
 
-Este repositório guarda as versões públicas, a documentação e o espaço para ideias e problemas. Use as
+Este repositório guarda a documentação, a política de privacidade e o espaço para ideias e problemas. Use as
 **Issues** para sugerir uma função ou reportar um problema (o app tem botões para isso nas Configurações).
 
 ## Privacidade

@@ -90,7 +90,7 @@ Novel Shelf is coming to **Google Play**. Updates will be delivered by the store
 
 ## Feedback
 
-This repository holds the public releases, the documentation and the place for ideas and bug reports.
+This repository holds the documentation, the privacy policy and the place for ideas and bug reports.
 Use **Issues** to suggest a feature or report a problem (the app has buttons for both in Settings).
 
 ## Privacy
